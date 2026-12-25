@@ -50,11 +50,6 @@
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=thenexera&repo=yt-veloce&theme=react&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=E100FF" />
       </a>
     </td>
-    <td width="50%" valign="top">
-      <br/>
-      <b>🐱 Gitcarts</b> — a playful, cat-themed commerce platform<br/>
-      <sub>React · TypeScript · Firestore · Cloudflare · Discord bots</sub>
-    </td>
   </tr>
 </table>
 
@@ -95,10 +90,6 @@
 
 <p align="center">
   <img width="55%" src="https://streak-stats.demolab.com/?user=thenexera&theme=react&hide_border=true&background=0D1117&ring=A855F7&fire=E100FF&currStreakLabel=A855F7" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thenexera&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" />
 </p>
 
 ---
