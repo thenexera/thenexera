@@ -1,3 +1,4 @@
+<p>
 <a href="film/film.py">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="film/still.webp">
@@ -5,6 +6,7 @@
     <img src="film/film.webp" width="100%" alt="A short film. The word Nexera is printed in Python, C, C++, JavaScript, Java and C#. It splits into the bytes 4E 65 78 65 72 61, then into bits, and the bits of the whole compiled program form the name Nexera. Automation, AI/ML, reverse engineering.">
   </picture>
 </a>
+</p>
 
 ```python
 nexera = Engineer(
