@@ -12,11 +12,9 @@ I build automation, train models, and take software apart to see how it works. M
 
 ### Projects
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [emberhelm](https://github.com/thenexera/emberhelm) | A control panel you host yourself for Minecraft and other game servers | TypeScript, Node.js, React |
-| [surfshark-panel](https://github.com/thenexera/surfshark-panel) | Runs Surfshark connections and separate Chrome sessions from one screen | Python, Django, Selenium, React |
-| [yt-veloce](https://github.com/thenexera/yt-veloce) | A desktop app for yt-dlp that shows the exact command behind every button | TypeScript, Electron, React |
+- **[emberhelm](https://github.com/thenexera/emberhelm)** is a control panel you host yourself for Minecraft and other game servers. Built with TypeScript, Node.js and React.
+- **[surfshark-panel](https://github.com/thenexera/surfshark-panel)** runs Surfshark connections and separate Chrome sessions from one screen. Built with Python, Django, Selenium and React.
+- **[yt-veloce](https://github.com/thenexera/yt-veloce)** is a desktop app for yt-dlp that shows the exact command behind every button. Built with TypeScript, Electron and React.
 
 ### Languages and tools
 
