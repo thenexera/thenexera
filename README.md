@@ -8,7 +8,7 @@
 </a>
 </p>
 
-I build automation, train models, and take software apart to see how it works. Most of it is in Python, with C and C++ when I need to work closer to the machine.
+I build automation, train models, and take software apart to see how it works. Python is my main language, and I use C and C++ when I need to work closer to the machine.
 
 ### Projects
 
